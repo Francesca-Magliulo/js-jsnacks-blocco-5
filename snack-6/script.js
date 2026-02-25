@@ -12,3 +12,15 @@ const zucchine = [
 ];
 
 // A partire dall'array fornito, crea due array. Uno con le zucchine più lunghe di almeno 15cm. L'altro con le restanti.
+let zucchineGrandi = []
+let altro = []
+
+zucchine.forEach((zucchina) => {
+  if(zucchina.length >= 15) {
+    zucchineGrandi.push(zucchina)
+  }else {
+    altro.push(zucchina)
+  }
+})
+console.log(zucchineGrandi)
+console.log(altro)
